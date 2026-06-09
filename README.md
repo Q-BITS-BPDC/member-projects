@@ -4,7 +4,7 @@ Research and open-source work by Q-BITS members. Projects listed here are indepe
 
 ---
 
-## Active Projects
+## Completed Projects
 
 ### QResP — Quantum-Resilient Provenance Audit
 **Author:** [@adityasharma1307](https://github.com/adityasharma1307) · **Repo:** [adityasharma1307/qresp](https://github.com/adityasharma1307/qresp)
