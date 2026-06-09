@@ -7,7 +7,7 @@ Research and open-source work by Q-BITS members. Projects listed here are indepe
 ## Completed Projects
 
 ### QResP — Quantum-Resilient Provenance Audit
-**Author:** [@adityasharma1307](https://github.com/adityasharma1307) · **Repo:** [adityasharma1307/qresp](https://github.com/adityasharma1307/qresp)
+**Author:** [@adityasharma1307](https://github.com/adityasharma1307) · **Repo:** [adityasharma1307/qresp](https://github.com/adityasharma1307/qresp) OR [Q-BITS-BPDC/qresp](https://github.com/Q-BITS-BPDC/qresp)
 
 A command-line tool that audits the cryptographic provenance of public machine learning models on HuggingFace and classifies each by quantum vulnerability.
 
